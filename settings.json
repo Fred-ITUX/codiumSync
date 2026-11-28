@@ -1,4 +1,5 @@
 {
-    "editor.minimap.enabled": false,
-    "claudeCode.preferredLocation": "panel"
+    "workbench.startupEditor": "none",
+    "claudeCode.preferredLocation": "panel",
+    "editor.minimap.enabled": false
 }
