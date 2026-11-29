@@ -1,5 +1,6 @@
 {
     "workbench.startupEditor": "none",
     "claudeCode.preferredLocation": "panel",
-    "editor.minimap.enabled": false
+    "editor.minimap.enabled": false,
+    "security.workspace.trust.untrustedFiles": "open"
 }
