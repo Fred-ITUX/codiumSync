@@ -15,8 +15,8 @@ codiumSync/
 
 ## ✂️ Snippets
 
-| File | Count | Snippets |
-|---|---|---|
+| File | Count | 
+|---|---|
 | `latex.json` |  Doc template, Itemize, Enumerate, Center, Section / Subsection / Sub-subsection, Clearpage, Space, code boxes |
 | `shellscript.json` | Quality Of Life |
 | `python.json` | Quality Of Life |
