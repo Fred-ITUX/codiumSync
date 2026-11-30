@@ -31,5 +31,5 @@ Copy the files into the flatpak's user folder:
 userDir="$HOME/.var/app/com.vscodium.codium/config/VSCodium/User"
 mkdir -p "$userDir/snippets"
 cp settings.json "$userDir/"
-cp latex.json python.json shellscript.json "$userDir/snippets/"
+rsync -a --delete "snippets" "$userDir/snippets"
 ```
