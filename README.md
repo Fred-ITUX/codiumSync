@@ -3,8 +3,6 @@
 ![VSCodium](https://img.shields.io/badge/editor-VSCodium-2F80ED?logo=vscodium&logoColor=white)
 ![Install](https://img.shields.io/badge/install-flatpak-4A90D9?logo=flatpak&logoColor=white)
 
-**Date**: 2026_10_29
-
 VSCodium user settings and snippets, so a new install starts with the same editor setup.
 
 ```text
@@ -19,9 +17,9 @@ codiumSync/
 
 | File | Count | Snippets |
 |---|---|---|
-| `latex.json` | 16 | Doc template, Itemize, Enumerate, Center, Section / Subsection / Sub-subsection, Clearpage, Space, code boxes |
-| `shellscript.json` | 4 | If, Elif, Echo, Modules import |
-| `python.json` | 1 | Print |
+| `latex.json` |  Doc template, Itemize, Enumerate, Center, Section / Subsection / Sub-subsection, Clearpage, Space, code boxes |
+| `shellscript.json` | Quality Of Life |
+| `python.json` | Quality Of Life |
 
 ## 📥 Restore
 
