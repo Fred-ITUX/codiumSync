@@ -1,39 +1,24 @@
 {
-
-	"If shortcut": {
-		"prefix": "if",
-		"body": [
-			"if [  ]; then",
-			"    ",
-			"fi"
-		],
-		"description": "If structure shortcut"
-	},
-
-	"Elif shortcut": {
-		"prefix": "elif",
-		"body": [
-			"elif [  ]; then",
-			"    ",
-			"fi"
-		],
-		"description": "Elif structure shortcut"
-	},
-	"Echo shortcut": {
-		"prefix": "echo",
-		"body": [
-			"echo \"\""
-		],
-		"description": "echo shortcut"
-	},
-
-	"Modules import":{
-		"prefix": "modules",
-		"body": [
-			"if [ -f \"\\$HOME/.bash_common\"   ]; then . \"\\$HOME/.bash_common\"  ; else echo -e \"[CRITICAL ERROR] Bash module not found: \\$HOME/.bash_common\"  ; exit 1; fi",
-			"if [ -f \"\\$HOME/.bash_functions\" ]; then . \"\\$HOME/.bash_functions\"; else echo -e \"[CRITICAL ERROR] Bash module not found: \\$HOME/.bash_functions\"; exit 1; fi",
-		],
-		"description": "modules import for bash"
-	}
-
+	// Place your snippets for Shell Script here. Each snippet is defined under a snippet name and has a prefix, body and 
+	// description. The prefix is what is used to trigger the snippet and the body will be expanded and inserted. Possible variables are:
+	// $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders. Placeholders with the 
+	// same ids are connected.
+	// Example:
+	// "Print to console": {
+	// 	"prefix": "log",
+	// 	"body": [
+	// 		"console.log('$1');",
+	// 		"$2"
+	// 	],
+	// 	"description": "Log output to console"
+	// }
+	//
+	// You can also restrict snippets to specific files using include/exclude patterns:
+	// "Test snippet": {
+	// 	"prefix": "test",
+	// 	"body": "test('$1', () => {\n\t$0\n});",
+	// 	"include": ["**/*.test.ts", "*.spec.ts"],
+	// 	"exclude": ["**/temp/*.ts"],
+	// 	"description": "Insert test block"
+	// }
 }
